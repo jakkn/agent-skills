@@ -87,12 +87,12 @@ Rule: **when sources conflict, clig.dev wins.** Where clig.dev is silent, the mo
 
 ### Errors
 - Exit 0 iff success; nonzero iff error. Map distinct codes to important failure modes (TW, LO, CLIG).
-- Error format: code, title, description, how to fix, URL. Example (12F):
+- Error format: code, title, description, how to fix, URL (12F). Example:
   ```
-  Error: EPERM - Invalid permissions on myfile.out
-  Cannot write to myfile.out, file does not have write permissions.
-  Fix with: chmod +w myfile.out
-  https://github.com/jdxcode/myapp
+  Error: EACCES - cannot write report.csv
+  The file exists and is read-only.
+  Fix: chmod +w report.csv, or pass --output to write elsewhere.
+  Docs: https://example.com/docs/errors#eacces
   ```
 - Catch expected errors and rewrite them for humans. No stack traces for anticipated errors; route errors through one central handler (LO, CLIG).
 - Unexpected errors: traceback plus bug-report instructions; full debug via `DEBUG`. Optionally write a log file with timestamps, no ANSI codes, rotated (12F, CLIG).

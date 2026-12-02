@@ -23,8 +23,6 @@ claude plugin marketplace add jakkn/agent-skills
 claude plugin install cli-design@agent-skills
 ```
 
-Private repo: the machine needs git access to GitHub, through an SSH key or `gh auth login && gh auth setup-git`.
-
 ## Update
 
 ```bash

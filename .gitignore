@@ -1,6 +1,8 @@
-# Allowlist: only the marketplace and plugins are tracked.
+# Allowlist: only the marketplace, skills and evals are tracked.
 /*
 !/.gitignore
 !/README.md
 !/.claude-plugin/
-!/plugins/
+!/skills/
+!/evals/
+.cc-writes

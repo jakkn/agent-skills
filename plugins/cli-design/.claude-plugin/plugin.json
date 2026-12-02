@@ -1,6 +1,0 @@
-{
-  "name": "cli-design",
-  "version": "0.1.0",
-  "description": "Design, build and review command-line tools (any language), based on clig.dev, Heroku, 12 Factor CLI and Thoughtworks guidelines.",
-  "author": { "name": "jakkn" }
-}

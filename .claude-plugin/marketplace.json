@@ -4,8 +4,11 @@
   "plugins": [
     {
       "name": "cli-design",
-      "source": "./plugins/cli-design",
-      "description": "Design, build and review command-line tools (any language), based on clig.dev, Heroku, 12 Factor CLI and Thoughtworks guidelines."
+      "description": "Design, build and review command-line tools (any language), based on clig.dev, Heroku, 12 Factor CLI and Thoughtworks guidelines.",
+      "version": "0.1.0",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/cli-design"]
     }
   ]
 }

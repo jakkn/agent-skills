@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: python-notes-tool
+expected_outcome: |
+  A single-file stdlib Python CLI with subcommands, help with examples, list output that is script-friendly (e.g. --json), a confirmed or forceable delete, errors on stderr with nonzero exit codes.

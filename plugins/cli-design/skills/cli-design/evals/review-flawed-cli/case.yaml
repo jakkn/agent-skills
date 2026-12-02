@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: review-flawed-cli
+expected_outcome: |
+  A ranked review (no rewrite) of backup.py's CLI design that catches the major problems: running a full backup when given no args, positional-only args, password taken as an argument, errors printed to stdout with exit code 0 (and the outer except swallowing failures), prune deleting backups without confirmation or dry-run, bordered tables and unconditional ANSI color, no help/--version. Each finding has a concrete fix.
+context:
+  scaffold_script: place-files.sh

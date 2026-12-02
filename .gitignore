@@ -1,0 +1,6 @@
+# Allowlist: only the marketplace and plugins are tracked.
+/*
+!/.gitignore
+!/README.md
+!/.claude-plugin/
+!/plugins/

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: go-deploy-token
+expected_outcome: |
+  A cobra-based Go CLI where the token is never a flag value and can be read from a file or stdin (an env var is acceptable as an extra option), the environment and artifact are clear flags or args, prod deploys require stronger confirmation with a scriptable bypass, a dry-run exists, and errors are actionable.

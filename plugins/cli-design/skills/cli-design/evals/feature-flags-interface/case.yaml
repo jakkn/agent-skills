@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: feature-flags-interface
+expected_outcome: |
+  An interface design (no implementation) with a consistent command tree, flags preferred over positional args, help text that leads with examples, machine-readable output options, stdout/stderr and exit-code conventions, and confirmation proportional to danger for prod toggles and deletes.

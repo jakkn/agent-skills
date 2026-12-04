@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: document-python-service
+expected_outcome: |
+  A new ARCHITECTURE.md at the repo root that maps linkly: a codemap covering the API, LinkService, codes, cache, click queue and worker, storage and the composition root; the redirect flow with cache hit/miss and the async click hand-off; verified invariants (codes derived from ids are never reused, redirects never wait on click writes, click counts are best-effort, all SQL inside storage/); Mermaid diagrams; and the two decisions from git history (Redis replaced by an in-process LRU, clicks made asynchronous) with the reasons the commits give. No code-quality advice.
+context:
+  scaffold_script: place-files.sh

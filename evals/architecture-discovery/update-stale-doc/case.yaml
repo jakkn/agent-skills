@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: update-stale-doc
+expected_outcome: |
+  ARCHITECTURE.md is edited in place, not rewritten: its Glossary, structure and correct claims survive, while the stale claims are fixed (Redis cache -> in-process LRU, linkly/web.py -> linkly/api/server.py, synchronous click writes -> ClickQueue + ClickWorker, "click counts are exact" -> best-effort) and the missing modules (events.py, worker.py, app.py) are added. The user gets a short list of what changed and why.
+context:
+  scaffold_script: place-files.sh

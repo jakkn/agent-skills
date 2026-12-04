@@ -9,6 +9,14 @@
       "source": "./",
       "strict": false,
       "skills": ["./skills/cli-design"]
+    },
+    {
+      "name": "architecture-discovery",
+      "description": "Map an existing codebase with cheap subagents and write a verified ARCHITECTURE.md (codemap, key flows, invariants, Mermaid, history), or fix drift in an existing one.",
+      "version": "0.1.0",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/architecture-discovery"]
     }
   ]
 }

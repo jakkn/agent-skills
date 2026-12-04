@@ -5,6 +5,7 @@ Agent skills in the open `SKILL.md` format. They work in Claude Code, Codex, Cur
 | Skill | What it does |
 |---|---|
 | `cli-design` | Design, build and review CLI tools in any language |
+| `architecture-discovery` | Map an existing codebase and write or refresh a verified ARCHITECTURE.md |
 
 ## Install
 

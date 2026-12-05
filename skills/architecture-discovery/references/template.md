@@ -62,11 +62,17 @@ logging/observability, concurrency model, persistence and migrations,
 security boundaries (auth, input validation), testing layout, build and
 deploy.>
 
-## History and decisions
+## Key decisions
 
-<Up to ~8 bullets from the history miner: date, what changed, why (as the
-commits state it), short hash. Then one line on hotspots and any coupling
-across subsystem boundaries.>
+<Usually 3–7 bullets. Each is one decision a newcomer might otherwise undo,
+written as "X instead of Y" plus the reason. Final state only: no dates, no
+commit hashes, no fixes, no "first A, then B, then C". Test each entry: if
+a newcomer reverted it, would something important break or come back? If
+not, drop it. Skip anything Invariants already says. Name a commit only when
+the reason is written down nowhere else. Coupling across subsystem
+boundaries, if the history shows it, gets one line at the end.>
+
+- **<X> instead of <Y>**, because <reason>.
 
 ## Unknowns
 

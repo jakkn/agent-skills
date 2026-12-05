@@ -135,9 +135,11 @@ Shape: age, commit count, active period, number of authors.
 Hotspots: top ~8 files with change counts and which subsystem owns them.
 Cross-subsystem coupling: pairs, co-change count and %, one line on why if
   the commits say.
-Decisions: up to 8 structural decisions, each: date, short hash, what
-  changed, the reason as stated in the commit (quote it briefly). Only
-  reasons the history actually gives.
+Decisions: up to 8 structural decisions that still hold today, each: what
+  was chosen instead of what, the reason as stated in the commit (quote it
+  briefly), short hash. Only reasons the history actually gives. Skip fixes,
+  and choices that were later reverted or replaced; for a feature reworked
+  several times, report only the final choice.
 Timeline: subsystem → first appeared.
 Uncertain: anything inferred rather than read.
 

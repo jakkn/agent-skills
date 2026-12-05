@@ -69,7 +69,7 @@ Read `references/template.md` and follow its structure. The principles behind it
 - **Cite by path and symbol, not line number.** `linkly/core/shortener.py` (`LinkService.resolve`) survives edits; `:142` rots in a week. Line numbers belong in the reports you verified against, not in the doc.
 - **Name things so they can be grepped.** A reader should be able to search for every type, file and module you mention.
 - **Invariants are the most valuable section.** "The redirect path never writes to the database" tells a newcomer more than a page of description. Include only ones you verified in code, and say where they are enforced, or that they're only by convention.
-- **Say why where history shows it.** A one-line rationale from a commit message ("Redis cache replaced by in-process LRU: single-node deploys, Redis was an ops burden") saves a newcomer from undoing it. Don't invent rationale the history doesn't support.
+- **Record decisions, not history.** The Key decisions section holds the few choices a newcomer might otherwise undo, each as "X instead of Y" with its reason: "In-process LRU instead of Redis, because deploys are single-node and Redis was one more service to operate." The history miner's report is raw material for this section; don't copy it in. Leave out dates, hashes, fixes, detours and step-by-step evolution: `git log` already has those, and a changelog goes stale. Don't invent reasons the history doesn't give.
 - **Diagrams carry structure, prose carries meaning.** One component diagram for the codemap, one sequence diagram per key flow, each small enough to read without zooming (about 12 nodes at most).
 - **Unknowns are stated.** If something couldn't be verified, say so briefly rather than smoothing it over.
 
